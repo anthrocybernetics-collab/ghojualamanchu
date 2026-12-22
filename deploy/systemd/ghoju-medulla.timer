@@ -1,0 +1,10 @@
+[Unit]
+Description=Ghojualamanchu: pulse every 5 minutes
+
+[Timer]
+OnActiveSec=10s
+OnUnitActiveSec=5min
+AccuracySec=15s
+
+[Install]
+WantedBy=timers.target

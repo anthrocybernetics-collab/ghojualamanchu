@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+# an organism is private: never commit one
+.ghoju*/
+state.json
+state.prev.json

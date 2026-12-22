@@ -1,0 +1,10 @@
+[Unit]
+Description=Ghojualamanchu: check the daily rhythm every hour
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

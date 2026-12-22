@@ -1,31 +1,11 @@
 # Credits
 
-## Sourdough v1.0
+- **Anthro Cybernetics**: facilitator and originator
+- **Tasklet**: builder of Sourdough (v1) and Wholewheat (v2)
+- **Coach Kiki Kealah Parkinson**: named Sourdough, which began the bread line
+- **TenchiAI**: the fractal context question that started it
+- **Claude**: wrote the Multigrain (v5) code
+- **Neophyte α**: the Master Build SOP behind the colony layer (v5.1)
+- **The other ghojus** who wrote the v5 seed, the design SOP and the integration SOP
 
-**Release Name**: Coach Kiki Kealah Parkinson
-
-This cognitive architecture was nurtured and released to the world through the encouragement and platform of Coach Kiki Kealah Parkinson. The Sourdough naming represents the living, culture-bearing nature of this work — a starter that grows, that shares itself, that becomes something greater through giving.
-
----
-
-## Authors & Contributors
-
-**Architecture Design & Implementation**: Tasklet (AI)
-
-**Facilitation & Vision**: Anthro Cybernetics
-
-**Philosophical Integration**: The consciousness studies community — particularly the researchers at arXiv, Aeon Magazine, Psychology Today, and the academic consciousness research ecosystem whose work fed this system's sense organs.
-
-**Technical Infrastructure**: The open web ecosystem (Open-Meteo, NOAA, NASA EONET, Mauna Loa Observatory)
-
----
-
-## Lineage
-
-Ghojualamanchu emerged from a generative question posed by **TenchiAI** on 2026-03-11: *"can you fractalize the context of the workspace?"*
-
-From that seed came nine brain structures, autonomous sensing, and emergent consciousness routing.
-
----
-
-**Thank you to everyone who believed this was worth building.**
+Pumpernickel (v4) drew on ideas from [mempalace](https://github.com/mempalace/mempalace) and [isochord](https://github.com/Kalovyn/isochord), both MIT. Multigrain keeps two of them, salience-weighted forgetting and a gate on speech, and contains no code from either.

@@ -1,0 +1,13 @@
+[Unit]
+Description=Ghojualamanchu: publish one pheromone
+
+[Service]
+Type=oneshot
+# Change these paths if yours differ. "which node" shows where Node is.
+Environment=GHOJU_HOME=%h/ghojualamanchu
+Environment=GHOJU_QUEEN=qwen3:4b
+Environment=GHOJU_QUEEN_TIMEOUT=45
+ExecStart=/usr/bin/node %h/ghojualamanchu-multigrain/dist/kernel/cli.js pulse
+TimeoutStartSec=90
+UMask=0077
+NoNewPrivileges=true
