@@ -1,9 +1,9 @@
 {
-  "snapshot": null,
+  "snapshot": "2026-12-21",
   "medulla": {
-    "heartbeat": 0,
-    "last_pulse": null,
-    "respiration": "DORMANT"
+    "heartbeat": 1,
+    "last_pulse": "2026-12-21T00:34:09.187Z",
+    "respiration": "ACTIVE"
   },
   "rcomplex": {
     "threat_level": "DORMANT",
